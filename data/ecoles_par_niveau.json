@@ -1,0 +1,174 @@
+{
+    "Lycée Jean Moulin": {
+        "Sixième": [
+            {
+                "matiere": "Mathématiques",
+                "enseignant" : {
+                    "nom": "Durand",
+                    "prenom": "Stéphane",
+                    "email": "s.durand@lycée-jean-moulin.fr"
+                }
+            },
+            {
+                "matiere": "Histoire-Géographie",
+                "enseignant" : {}
+            },
+            {
+                "matiere": "Anglais",
+                "enseignant" : {}
+            },
+            {
+                "matiere": "Physique-Chimie",
+                "enseignant" : {
+                    "nom": "Dupont",
+                    "prenom": "Julien",
+                    "email": "j.dupont@lycée-jean-moulin.fr"
+                }
+            },
+            {
+                "matiere": "Français",
+                "enseignant" : {
+                    "nom": "Morel",
+                    "prenom": "Julien",
+                    "email": "j.morel@lycée-jean-moulin.fr"
+                }
+            }
+        ],
+        "Cinquième": [
+            {
+                "matiere": "Mathématiques",
+                "enseignant" : {
+                    "nom": "Leclerc",
+                    "prenom": "Emma",
+                    "email": "e.leclerc@lycée-jean-moulin.fr"
+                }
+            },
+            {
+                "matiere": "Histoire-Géographie",
+                "enseignant" : {}
+            },
+            {
+                "matiere": "Anglais",
+                "enseignant" : {}
+            },
+            {
+                "matiere": "Physique-Chimie",
+                "enseignant" : {
+                    "nom": "Dupont",
+                    "prenom": "Marie",
+                    "email": "m.dupont@lycée-jean-moulin.fr"
+                }
+            },
+            {
+                "matiere": "Français",
+                "enseignant" : {
+                    "nom": "Dupont",
+                    "prenom": "Stéphane",
+                    "email": "s.dupont@lycée-jean-moulin.fr"
+                }
+            }
+        ]
+    },
+    "Collège Victor Hugo": {
+        "Quatrième": [
+            {
+                "matiere": "Mathématiques",
+                "enseignant" : {
+                    "nom": "Morel",
+                    "prenom": "Claire",
+                    "email": "c.morel@collège-victor-hugo.fr"
+                }
+            },
+            {
+                "matiere": "Histoire-Géographie",
+                "enseignant" : {}
+            },
+            {
+                "matiere": "Anglais",
+                "enseignant" : {
+                    "nom": "Durand",
+                    "prenom": "Claire",
+                    "email": "c.durand@collège-victor-hugo.fr"
+                }
+            },
+            {
+                "matiere": "Physique-Chimie",
+                "enseignant" : {}
+            },
+            {
+                "matiere": "Français",
+                "enseignant" : {}
+            }
+        ],
+        "Troisième": [
+            {
+                "matiere": "Mathématiques",
+                "enseignant" : {
+                    "nom": "Martin",
+                    "prenom": "Claire",
+                    "email": "c.martin@collège-victor-hugo.fr"
+                }
+            },
+            {
+                "matiere": "Histoire-Géographie",
+                "enseignant" : {
+                    "nom": "Martin",
+                    "prenom": "Marie",
+                    "email": "m.martin@collège-victor-hugo.fr"
+                }
+            },
+            {
+                "matiere": "Anglais",
+                "enseignant" : {
+                    "nom": "Morel",
+                    "prenom": "Marie",
+                    "email": "m.morel@collège-victor-hugo.fr"
+                }
+            },
+            {
+                "matiere": "Physique-Chimie",
+                "enseignant" : {
+                    "nom": "Dupont",
+                    "prenom": "Marie",
+                    "email": "m.dupont@collège-victor-hugo.fr"
+                }
+            },
+            {
+                "matiere": "Français",
+                "enseignant" : {}
+            }
+        ]
+    },
+    "Lycée Louise Michel": {
+        "Sixième": [
+            {
+                "matiere": "Mathématiques",
+                "enseignant" : {}
+            },
+            {
+                "matiere": "Histoire-Géographie",
+                "enseignant" : {
+                    "nom": "Martin",
+                    "prenom": "Julien",
+                    "email": "j.martin@lycée-louise-michel.fr"
+                }
+            },
+            {
+                "matiere": "Anglais",
+                "enseignant" : {
+                    "nom": "Martin",
+                    "prenom": "Luc",
+                    "email": "l.martin@lycée-louise-michel.fr"
+                }
+            },
+            {
+                "matiere": "Physique-Chimie",
+                "enseignant" : {}
+            },
+            {
+                "matiere": "Français",
+                "enseignant" : {}
+            }
+        ]
+    }
+}
