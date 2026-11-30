@@ -1,5 +1,6 @@
 import os
 import pandas as pd
+from sqlalchemy import create_engine
 
 file = pd.read_csv("data/avis_film_fr_sample.csv", sep=";")
 pd.set_option("display.max_columns",None)
@@ -51,3 +52,5 @@ df = extract("data/avis_film_fr_sample.csv", ";")
 df = transform(df)
 load(df, "avis_film_fr_sample_transform.csv")
 print(df.shape)
+
+##part 3 
