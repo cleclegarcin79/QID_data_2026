@@ -1,0 +1,1 @@
+print("Exercice 1 - Eric Kifalang")
