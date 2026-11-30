@@ -6,8 +6,8 @@ import pandas as pd
 # 1.(c) remplacer DEBUG par INFO : les logs de debug disparaissent
 # 4.    ajouter filename="monitoring_pipeline.log" pour écrire dans un fichier
 logging.basicConfig(format="%(asctime)s %(levelname)s : %(message)s",
-                    level=logging.DEBUG,
-                    # filename="monitoring_pipeline.log",
+                    level=logging.INFO,
+                     filename="monitoring_pipeline.log",
                     )
 
 
