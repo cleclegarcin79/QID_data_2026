@@ -1,9 +1,13 @@
 import pandas as pd
 import os
+import sqlalchemy
+from pandas import read_sql_query
+from sqlalchemy import create_engine
 
+# PARTIE 2 - TD
 
 #importation data frame
-#df = pd.read_csv("data/avis_film_fr_sample.csv", sep=";")
+df = pd.read_csv("data/avis_film_fr_sample.csv", sep=";")
 
 #lecture des 5 premieres lignes
 #print(df.head())
@@ -38,6 +42,16 @@ def load (chemin_folder, df):
     chemin_fichier = os.path.join(chemin_folder, "avis_film_fr_sample_transform.csv")
     df.to_csv(chemin_fichier, sep=";", index=False)
 
-df = extract("data/avis_film_fr_sample.csv")
-df = transform(df)
-load("output", df)
+#appel des 3 fonctions extract, transform, load
+#df = extract("data/avis_film_fr_sample.csv")
+#df = transform(df)
+#load("output", df)
+
+#PARTIE 3 - TD
+
+engine = create_engine("sqlite:///data_warehouse.sqlite")
+df.to_sql("avis_film_fr_sample", con=engine, if_exists="replace", index=False)
+
+#df = pd.read_sql_query("SELECT * FROM avis_film_fr_sample", con=engine)
+df = pd.read_sql_table("avis_film_fr_sample", con=engine)
+print(df.head())
