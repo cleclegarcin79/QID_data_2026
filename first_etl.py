@@ -1,13 +1,15 @@
 import pandas as pd
 import os
+from sqlalchemy import create_engine
 
-#2.1.1 Mise en pratique (first etl.py)
+
+#2.1.1 Mise en pratique (first_etl.py)
 
 df = pd.read_csv("data/avis_film_fr_sample.csv", sep=";")
 
 print(df.head(10))
 
-#2.2.1 Mise en pratique (first etl.py)
+#2.2.1 Mise en pratique (first_etl.py)
 
 print("Dimension initiale :", df.shape)
 
@@ -17,7 +19,7 @@ df = df.loc[:, ["Id", "review"]]
 
 print("Dimension transformée :", df.shape)
 
-#2.3.2 Mise en pratique (first etl.py)
+#2.3.2 Mise en pratique (first_etl.py)
 
 #1
 
@@ -55,3 +57,24 @@ df_transformed = transform(df_raw)
 
 #c
 load(df_transformed, "avis_film_fr_sample_transform.csv")
+
+
+#3.1.2 Mise en pratique (first_elt.py)
+
+#1
+
+df_2 = pd.read_csv("data/avis_film_fr_sample.csv", sep=";")
+
+engine = create_engine("sqlite:///data_warehouse.sqlite")
+
+data_warehouse = engine.connect()
+
+df_2.to_sql(
+    name="avis_film_fr_sample",
+    con=engine,
+    if_exists="replace",
+    index=False
+)
+
+#2
+
