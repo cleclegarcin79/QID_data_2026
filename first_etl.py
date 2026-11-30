@@ -55,3 +55,5 @@ df.to_sql("avis_film_fr_sample", con=engine, if_exists="replace", index=False)
 #df = pd.read_sql_query("SELECT * FROM avis_film_fr_sample", con=engine)
 df = pd.read_sql_table("avis_film_fr_sample", con=engine)
 print(df.head())
+
+#+++++====+++
