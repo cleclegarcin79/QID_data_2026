@@ -3,19 +3,41 @@ import os
 
 
 #importation data frame
-df = pd.read_csv("data/avis_film_fr_sample.csv", sep=";")
+#df = pd.read_csv("data/avis_film_fr_sample.csv", sep=";")
 
 #lecture des 5 premieres lignes
-print(df.head())
+#print(df.head())
 #affichage du nombre de ligne et de cologne
-print(df.shape)
+#print(df.shape)
 
 #suppression des lignes de review vide
-df = df.loc[df["review"].notna()]
+#df = df.loc[df["review"].notna()]
 #conservation des colonnes Id et review
-df = df.loc[:, ["Id","review"]]
-print(df.shape)
+#df = df.loc[:, ["Id","review"]]
+#print(df.shape)
 #creation folder
-os.makedirs("output", exist_ok=True)
+#os.makedirs("output", exist_ok=True)
 #creation csv
-df.to_csv("output/avis_film_fr_sample.csv", sep=";", index=False)
+#df.to_csv("output/avis_film_fr_sample.csv", sep=";", index=False)
+
+def extract(chemin_fichier, delimiter=";"):
+    df = pd.read_csv(chemin_fichier, sep=delimiter)
+    return df
+
+#df = extract("output/avis_film_fr_sample.csv")
+#print(df.head)
+
+def transform(df):
+    df = df.loc[df["review"].notna(), ["Id", "review"]]
+    return df.reset_index(drop=True)
+#df = transform(df)
+#print(df.head)
+
+def load (chemin_folder, df):
+    os.makedirs(chemin_folder, exist_ok=True)
+    chemin_fichier = os.path.join(chemin_folder, "avis_film_fr_sample_transform.csv")
+    df.to_csv(chemin_fichier, sep=";", index=False)
+
+df = extract("data/avis_film_fr_sample.csv")
+df = transform(df)
+load("output", df)
