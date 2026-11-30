@@ -2,3 +2,4 @@
 
 # gros fichiers generes par parquet_files.py
 output/*_big.*
+*.gitignore
