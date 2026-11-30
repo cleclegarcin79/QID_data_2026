@@ -1,8 +1,4 @@
-*.venv
-<<<<<<< HEAD
 output_big/
 __pycache__/
 .pytest_cache/
-=======
 .DS_Store
->>>>>>> 96053f2832a493c623c45a5e39c3bcfa1ae2447c
