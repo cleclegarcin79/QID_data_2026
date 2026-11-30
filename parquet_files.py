@@ -59,12 +59,13 @@ print(f"Lecture : Parquet est {temps_lecture_csv / temps_lecture_parquet:.1f} fo
 taille_csv = os.path.getsize("output/avis_film_fr_sample_big.csv") / 1e6
 print(f"Taille CSV     : {taille_csv:.1f} Mo")
 
-### (a) taille du fichier parquet
+### taille du fichier parquet
 taille_parquet = os.path.getsize("output/avis_film_fr_sample_big.parquet") / 1e6
 print(f"Taille Parquet : {taille_parquet:.1f} Mo")
 
-### (b) comparaison des tailles
+###comparaison des tailles
 print(f"Le fichier Parquet est {taille_csv / taille_parquet:.0f} fois plus petit que le CSV")
+
 
 
 
