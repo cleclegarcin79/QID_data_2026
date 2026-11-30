@@ -1,0 +1,14 @@
+INFO : Fichier data/avis_film_fr_sample.csv charge
+DEBUG : Dimension avant le filtre : (101, 3)
+INFO : Suppression des lignes sans commentaire
+INFO : Selection des colonnes Id et review
+DEBUG : Dimension apres le filtre : (99, 2)
+ERROR : Le fichier data/avis_film_en_sample.csv n'existe pas
+INFO : Fichier data/avis_film_fr_sample_without_id.csv charge
+DEBUG : Dimension avant le filtre : (101, 2)
+INFO : Suppression des lignes sans commentaire
+WARNING : La colonne Id est absente des donnees : creation de la colonne
+DEBUG : Dimension avant le filtre : (101, 3)
+INFO : Suppression des lignes sans commentaire
+INFO : Selection des colonnes Id et review
+DEBUG : Dimension apres le filtre : (99, 2)
