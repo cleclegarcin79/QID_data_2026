@@ -1,0 +1,24 @@
+INFO: --- TEST 1 : Fichier normal ---
+INFO: Extraction réussie : data/avis_film_fr_sample.csv
+DEBUG: Dimension initiale : (101, 3)
+INFO: Suppression des lignes sans commentaire
+INFO: Sélection des colonnes Id et review
+DEBUG: Dimension après transformation : (99, 2)
+INFO: Transformation réussie
+INFO: --- TEST 2 : Fichier inexistant ---
+ERROR: Le fichier data/avis_film_en_sample.csv n'existe pas
+INFO: --- Création du fichier sans Id ---
+INFO: Fichier sans Id créé
+INFO: --- TEST 3 : Fichier sans Id ---
+INFO: Extraction réussie : data/avis_film_fr_sample_without_id.csv
+DEBUG: Dimension initiale : (101, 2)
+INFO: Suppression des lignes sans commentaire
+INFO: Sélection des colonnes Id et review
+WARNING: La colonne Id est absente
+INFO: Création automatique de la colonne Id
+DEBUG: Dimension initiale : (101, 3)
+INFO: Suppression des lignes sans commentaire
+INFO: Sélection des colonnes Id et review
+DEBUG: Dimension après transformation : (99, 2)
+INFO: Transformation réussie
+INFO: --- Fin du programme ---
