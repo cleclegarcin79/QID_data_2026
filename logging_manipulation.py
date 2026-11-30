@@ -7,7 +7,7 @@ import pandas as pd
 # 4.    ajouter filename="monitoring_pipeline.log" pour écrire dans un fichier
 logging.basicConfig(format="%(asctime)s %(levelname)s : %(message)s",
                     level=logging.INFO,
-                     filename="monitoring_pipeline.log",
+                    filename="monitoring_pipeline.log",
                     )
 
 

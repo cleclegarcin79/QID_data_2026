@@ -1,0 +1,9 @@
+2026-11-30 16:21:21,987 INFO : Fichier data/avis_film_fr_sample.csv chargé
+2026-11-30 16:21:21,989 INFO : Lignes sans commentaire supprimées
+2026-11-30 16:21:21,990 INFO : Colonnes Id et review conservées
+2026-11-30 16:21:21,991 ERROR : Le fichier data/avis_film_en_sample.csv n'existe pas
+2026-11-30 16:21:22,029 INFO : Fichier data/avis_film_fr_sample_without_id.csv chargé
+2026-11-30 16:21:22,030 INFO : Lignes sans commentaire supprimées
+2026-11-30 16:21:22,031 WARNING : Colonne Id absente : création de la colonne à la volée
+2026-11-30 16:21:22,034 INFO : Lignes sans commentaire supprimées
+2026-11-30 16:21:22,056 INFO : Colonnes Id et review conservées
