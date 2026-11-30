@@ -1,0 +1,12 @@
+*.venv
+
+# Fichiers générés par les scripts du TD2
+output/
+*.sqlite
+*.log
+__pycache__/
+.pytest_cache/
+data/no_data.csv
+data/no_missing_values.csv
+data/no_review_column.csv
+data/avis_film_fr_sample_without_id.csv
